@@ -1,0 +1,3 @@
+PyQt6>=6.6
+requests>=2.31
+striprtf>=0.0.26
